@@ -2,8 +2,8 @@
   "meta": {
     "titel": "Focus Caravaning Zulassungszahlen",
     "quelle": "Kraftfahrt-Bundesamt / Berechnungen: MiiOS",
-    "datenstand": "Oktober 2026",
-    "aktualisiert_am": "2026-11-12"
+    "datenstand": "November 2026",
+    "aktualisiert_am": "2026-12-11"
   },
   "records": [
     {
@@ -1421,6 +1421,13 @@
       "wert": 8131
     },
     {
+      "jahr": 2026,
+      "monat": 11,
+      "fahrzeugart": "Wohnmobile",
+      "kennzahl": "Besitzumschreibungen",
+      "wert": 6610
+    },
+    {
       "jahr": 2010,
       "monat": 1,
       "fahrzeugart": "Wohnmobile",
@@ -2833,6 +2840,13 @@
       "fahrzeugart": "Wohnmobile",
       "kennzahl": "Neuzulassungen",
       "wert": 3395
+    },
+    {
+      "jahr": 2026,
+      "monat": 11,
+      "fahrzeugart": "Wohnmobile",
+      "kennzahl": "Neuzulassungen",
+      "wert": 2850
     },
     {
       "jahr": 2010,
@@ -4249,6 +4263,13 @@
       "wert": 5518
     },
     {
+      "jahr": 2026,
+      "monat": 11,
+      "fahrzeugart": "Wohnwagen",
+      "kennzahl": "Besitzumschreibungen",
+      "wert": 3692
+    },
+    {
       "jahr": 2010,
       "monat": 1,
       "fahrzeugart": "Wohnwagen",
@@ -5661,6 +5682,13 @@
       "fahrzeugart": "Wohnwagen",
       "kennzahl": "Neuzulassungen",
       "wert": 983
+    },
+    {
+      "jahr": 2026,
+      "monat": 11,
+      "fahrzeugart": "Wohnwagen",
+      "kennzahl": "Neuzulassungen",
+      "wert": 718
     }
   ],
   "trendValues": [
@@ -6144,7 +6172,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "fehlende_monate": []
     },
@@ -6482,7 +6511,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "fehlende_monate": []
     },
@@ -6820,7 +6850,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "fehlende_monate": []
     },
@@ -7158,7 +7189,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "fehlende_monate": []
     }
